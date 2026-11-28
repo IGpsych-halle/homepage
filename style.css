@@ -1231,7 +1231,7 @@ footer {
 
     overflow: hidden;
 
-    position: relative;
+    /*position: relative;*/
 
     min-width: 0;
     max-width: 100%;
